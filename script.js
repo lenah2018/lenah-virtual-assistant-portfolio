@@ -1,11 +1,14 @@
 
+
 document.addEventListener("DOMContentLoaded", function () {
 
     // MOBILE NAVIGATION
-    const menuToggle = document.getElementById("menu-toggle");
-    const navMenu = document.getElementById("nav-menu");
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector("header nav");
 
     if (menuToggle && navMenu) {
+
+        menuToggle.setAttribute("aria-expanded", "false");
 
         menuToggle.addEventListener("click", function () {
 

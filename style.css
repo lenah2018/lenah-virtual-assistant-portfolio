@@ -8,10 +8,10 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Georgia, "Times New Roman", serif;
     background-color: #faf8f4;
     color: #263247;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
 /* HEADER */
@@ -29,6 +29,7 @@ header {
 
 .logo {
     color: #d5b477;
+    font-family: Georgia, serif;
     font-size: 28px;
     letter-spacing: 2px;
 }
@@ -81,14 +82,16 @@ header nav a:hover {
 }
 
 .hero h1 {
-    font-size: 48px;
+    font-size: 52px;
     margin-bottom: 12px;
+    font-weight: normal;
 }
 
 .hero h2 {
     color: #d5b477;
     font-size: 23px;
     margin-bottom: 20px;
+    font-weight: normal;
 }
 
 .hero p:not(.welcome) {
@@ -121,8 +124,9 @@ section {
 
 section h2 {
     color: #172b45;
-    font-size: 32px;
+    font-size: 34px;
     margin-bottom: 20px;
+    font-weight: normal;
 }
 
 section > p {
@@ -168,6 +172,8 @@ section > p {
 .service-card h3 {
     color: #172b45;
     margin-bottom: 12px;
+    font-weight: normal;
+    font-size: 19px;
 }
 
 .service-card p {
@@ -198,6 +204,8 @@ section > p {
 .project-card h3 {
     color: #172b45;
     margin-bottom: 12px;
+    font-weight: normal;
+    font-size: 21px;
 }
 
 .project-card span {
@@ -206,6 +214,94 @@ section > p {
     font-size: 13px;
     font-weight: bold;
     margin-top: 15px;
+}
+
+.project-card a {
+    color: #92723c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}
+
+/* FAQ SECTION */
+#faq {
+    background-color: #faf8f4;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 35px auto 0;
+    text-align: left;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #e7dfd0;
+    border-left: 5px solid #d5b477;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.faq-item:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.09);
+}
+
+.faq-item summary {
+    padding: 22px 25px;
+    color: #172b45;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 55px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #92723c;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item[open] summary {
+    color: #92723c;
+    border-bottom: 1px solid #eee6d8;
+}
+
+.faq-item p {
+    padding: 20px 25px;
+    color: #4a5361;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.faq-item a {
+    color: #92723c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.faq-item a:hover {
+    text-decoration: underline;
 }
 
 /* CONTACT SECTION */
@@ -256,7 +352,7 @@ footer p {
     }
 
     .hero h1 {
-        font-size: 40px;
+        font-size: 44px;
     }
 }
 
@@ -290,7 +386,7 @@ footer p {
     }
 
     .hero h1 {
-        font-size: 34px;
+        font-size: 36px;
     }
 
     .hero h2 {
@@ -302,11 +398,25 @@ footer p {
     }
 
     section h2 {
-        font-size: 27px;
+        font-size: 29px;
     }
 
     .services-container,
     .project-container {
         grid-template-columns: 1fr;
+    }
+
+    .faq-item summary {
+        font-size: 16px;
+        padding: 18px 45px 18px 18px;
+    }
+
+    .faq-item summary::after {
+        right: 17px;
+    }
+
+    .faq-item p {
+        padding: 17px 18px;
+        font-size: 15px;
     }
 }

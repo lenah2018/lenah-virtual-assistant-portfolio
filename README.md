@@ -56,3 +56,10 @@ Email: lenahauma95@gmail.com
 WhatsApp: +254 794 825 802
 
 Thank you for visiting my portfolio!
+
+
+## Portfolio Preview
+
+Explore my professional virtual assistant and digital support portfolio.
+
+[Visit My Portfolio](https://lenah2018.github.io/lenah-virtual-assistant-portfolio/)

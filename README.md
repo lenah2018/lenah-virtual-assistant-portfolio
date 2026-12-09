@@ -1,4 +1,20 @@
 
+<div align="center">
+  <img src="https://avatars.githubusercontent.com/u/356361952?v=4" width="160" alt="Lenah Auma profile photo">
+
+  <h1>LENAH AUMA</h1>
+
+  <h3>Professional | Lifelong Learner | Aspiring Entrepreneur</h3>
+
+  <p>
+    Web Design & Development • Customer Support • Healthcare Support • Aviation
+  </p>
+
+  <p><strong>Dream • Learn • Create • Grow</strong></p>
+</div>
+
+<hr>
+
 # Lenah Auma | Virtual Assistant & Digital Support Professional
 
 Welcome to my professional portfolio repository!

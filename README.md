@@ -4,7 +4,7 @@
 
   <h1>LENAH AUMA</h1>
 
-  <h3>Professional |Digital Services| entrepreneur </h3>
+  <h3>Professional |Digital Services| Entrepreneur </h3>
 
   <p>
     Web Design & Development • Customer Support • Healthcare Support • Aviation

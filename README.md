@@ -79,3 +79,4 @@ Thank you for visiting my portfolio!
 Explore my professional virtual assistant and digital support portfolio.
 
 [Visit My Portfolio](https://lenah2018.github.io/lenah-virtual-assistant-portfolio/)
+![Virtual Assistant Portfolio Preview](virtual-assistant-portfolio.png)
